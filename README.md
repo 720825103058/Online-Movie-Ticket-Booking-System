@@ -1,2 +1,2 @@
-# Online-Movie-Ticket-Booking-System
-Online Movie Ticket Booking System using PHP and MySQL
+# movie_ticket
+Online Movie ticket booking system php project
